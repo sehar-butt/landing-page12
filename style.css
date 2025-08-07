@@ -1,0 +1,195 @@
+/* style.css */
+
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Utility Colors */
+.text-orange {
+  color: #f15a24;
+}
+
+.bg-orange {
+  background-color: #f15a24;
+}
+
+.bg-light-orange {
+  background-color: #fff5f1;
+}
+
+.btn-orange {
+  background-color: #f15a24;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  border: none;
+}
+
+.btn-orange:hover {
+  background-color: #d84e1f;
+  color: #fff;
+}
+
+.btn-outline-orange {
+  border: 2px solid #f15a24;
+  color: #f15a24;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  background-color: transparent;
+}
+
+.btn-outline-orange:hover {
+  background-color: #f15a24;
+  color: #fff;
+}
+
+/* Header */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f15a24;
+}
+
+.nav-link {
+  color: #333;
+  font-weight: 500;
+  margin-left: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #f15a24;
+}
+
+/* Hero */
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 40px;
+}
+
+/* Services Section */
+.service-box {
+  transition: transform 0.3s ease;
+  border-radius: 10px;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+}
+
+.service-box img {
+  margin-bottom: 10px;
+}
+
+.service-box h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Simple Steps Section */
+.bg-light-orange ul {
+  padding-left: 20px;
+}
+
+.bg-light-orange ul li {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Our Agency Section */
+section h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+section p.lead {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #555;
+}
+
+/* Testimonials */
+.bg-light .p-4 {
+  border-left: 4px solid #f15a24;
+}
+
+.bg-white {
+  background-color: #fff !important;
+}
+
+/* Footer */
+footer a {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .btn-orange,
+  .btn-outline-orange {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .service-box {
+    margin-bottom: 20px;
+  }
+}
